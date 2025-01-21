@@ -23,7 +23,7 @@
 <tr>
 <td>Acrylic sheet</td>
 <td>1</td>
-<td></td>
+<td>1.7494</td>
 <td></td>
 <td></td>
 <td></td>
