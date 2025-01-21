@@ -68,7 +68,7 @@
 <td>-</td>
 <td>0.000055</td>
 <td>200</td>
-<td></td>
+<td>0.011</td>
 <td>25%</td>
 <td>Aluminum</td>
 </tr>
@@ -81,7 +81,7 @@
 <td>0.334</td>
 <td>4.145x10^-5</td>
 <td>240</td>
-<td></td>
+<td>0.0126</td>
 <td>66.6%</td>
 <td>Stainless steel</td>
 </tr>
