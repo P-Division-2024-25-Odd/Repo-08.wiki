@@ -49,24 +49,24 @@
 <tr>
 <td>Foam board</td>
 <td>1</td>
-<td></td>
-<td></td>
-<td></td>
-<td>-</td>
-<td></td>
+<td>0.4</td>
+<td>0.4</td>
+<td>0.01</td>
+<td>0.0008456</td>
+<td>0.0016</td>
 <td>180</td>
-<td></td>
+<td>0.288</td>
 <td>37.5%</td>
 <td>Corkboard</td>
 </tr>
 <tr>
 <td>Nylon rod</td>
 <td>1</td>
-<td></td>
-<td></td>
+<td>0.07</td>
+<td>0.03</td>
 <td>-</td>
 <td>-</td>
-<td></td>
+<td>0.000055</td>
 <td>200</td>
 <td></td>
 <td>25%</td>
@@ -75,11 +75,11 @@
 <tr>
 <td>Nut and bolt</td>
 <td>31</td>
-<td></td>
-<td></td>
+<td>0.03</td>
+<td>0.003</td>
 <td>-</td>
-<td></td>
-<td></td>
+<td>0.334</td>
+<td>4.145x10^-5</td>
 <td>240</td>
 <td></td>
 <td>66.6%</td>
