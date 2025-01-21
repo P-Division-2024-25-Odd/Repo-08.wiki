@@ -29,7 +29,7 @@
 <td>0.87333</td>
 <td>0.00172</td>
 <td>117</td>
-<td></td>
+<td>0.9132</td>
 <td>36%</td>
 <td>Recycled plastic</td>
 </tr>
