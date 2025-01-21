@@ -24,8 +24,8 @@
 <td>Acrylic sheet</td>
 <td>1</td>
 <td>2.2794</td>
+<td>0.58</td>
 <td>0.028</td>
-<td></td>
 <td></td>
 <td></td>
 <td>117</td>
