@@ -36,13 +36,13 @@
 <tr>
 <td>Stud 8mm</td>
 <td>1</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>0.26</td>
+<td>0.008</td>
+<td>0.04</td>
+<td>0.10246</td>
+<td>0.0000130624</td>
 <td>150</td>
-<td></td>
+<td>0.0002416544</td>
 <td>5%</td>
 <td>Aluminum</td>
 </tr>
